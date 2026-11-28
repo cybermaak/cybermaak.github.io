@@ -18,8 +18,8 @@ Public routes are `/`, `/polytray/`, `/maakdown/`, and `/khatmah/`. Existing
 Polytray/Maakdown media filenames and download destinations are preserved.
 Khatmah uses the approved Quiet editorial marketing design, with English and
 Arabic in one static page, a small local language-switch script, and selected
-media stored entirely in this website. Its media matches the reviewed 1.1
-exports; Apple verified public version 1.1.0 on 2026-09-24. GitHub Actions
+media stored entirely in this website. Its media matches the reviewed 1.2
+exports; Apple verified public version 1.2.0 on 2026-11-27. GitHub Actions
 publishes the central website as described in `publishing.md`.
 
 ## Content preparation

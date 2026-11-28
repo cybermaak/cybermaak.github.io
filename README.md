@@ -51,6 +51,6 @@ See [AGENTS.md](AGENTS.md) for instruction pointers and
 Use the [design language](docs/design-language.md) for visual updates. Khatmah's
 approved Quiet editorial design is integrated at `/khatmah/`; its
 [design history and asset handoff](docs/design/khatmah/README.md) remain outside
-the public build. Khatmah 1.1.0 was verified publicly available on 2026-09-24.
+the public build. Khatmah 1.2.0 was verified publicly available on 2026-11-27.
 The owner approved the final website, including the sharing previews, on
 2026-09-24 and authorized publication.

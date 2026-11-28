@@ -87,7 +87,7 @@ The three original proposals and accepted reference remain in
 `docs/design/khatmah/`, outside the public build. Follow the private product
 SOP for release verification and media preparation, and `docs/publishing.md`
 for the publication checks. Apple's public listing verified
-Khatmah 1.1.0 on 2026-09-24; the featured release is available. Verify release
+Khatmah 1.2.0 on 2026-11-27; the featured release is available. Verify release
 facts again when preparing future product updates.
 
 ## Project context

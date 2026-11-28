@@ -1,3 +1,8 @@
+> Current release: **1.2.0**, owner-approved for publication November 28, 2026.
+> The current source is `public/khatmah/`; the 1.2 asset manifest and refresh
+> section below supersede September's 1.1 proposals and iteration-only waiver.
+> Safari/WebKit responsive verification is complete for the approved1.2 candidate.
+
 # Khatmah landing-page design and handoff
 
 Prepared 2026-09-23; responsive previews and a refined direction added the same day.

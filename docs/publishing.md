@@ -12,6 +12,8 @@ The Maakdown and Polytray Pages sites were already disabled when checked on
 2026-09-24. Their separate `pages.yml` workflows have also been disabled manually.
 App release workflows and repository source files are unchanged.
 
+### Historical migration concern (September 2026)
+
 The old `maaktech.dev` Cloudflare build connection remains enabled. The connector
 rejected the attempted update with an authentication error. After being informed
 that this connection deploys the repository root, the owner explicitly directed
@@ -121,3 +123,33 @@ release/commit. Public content changes require no private-repository credential.
 
 References: [GitHub custom Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 and [publishing-source settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Khatmah 1.2 publication, November 28, 2026
+
+The owner approved candidate `6ccee63` and Safari verification `6d3fe7f` for
+publication on both established domains. Apply these on the latest remote main;
+preserve the already-published OAuth pages and exclude unrelated dirty Polytray
+work. The approved Khatmah public bytes must remain identical after integration.
+The canonical product URL remains `https://cybermaak.dev/khatmah/`.
+
+Cloudflare's November 19 read-only inspection verified `maaktech.dev` as the
+production custom domain of `cybermaak-github-io`, connected to this repository's
+main with automatic builds, working root `/`, no build command, and
+`npx wrangler deploy`. Working root alone does not prove the deployed asset
+scope; `/AGENTS.md` returned 404 then. Keep the historical concern above distinct
+from verified exposure. Do not change Cloudflare settings during this release.
+GitHub Actions builds and deploys `dist/` for cybermaak.dev.
+
+For subsequent refreshes follow the private product SOP linked by AGENTS.md,
+then check/build and review the actual static artifact. For LAN phone review,
+serve only `dist/` or a hash-matched public snapshot on the Mac's current LAN IP;
+never serve the repository root. The November 27 snapshot was reviewed at
+192.168.88.52:4184; this is not a permanent hosting endpoint.
+
+Before pushing, inspect the outgoing range and public diff. After pushing,
+wait for Website and Workers Builds to succeed, verify both live HTML/JS/CSS
+and selected media hashes, and check canonical/social metadata, Arabic default,
+English switching and unchanged App Store destinations. Reuse Chrome/Safari
+UI evidence if the public candidate is identical. Preserve existing support,
+privacy and credits URLs and the separate information Worker. Private app SOP
+commits are not included in website pushes.
