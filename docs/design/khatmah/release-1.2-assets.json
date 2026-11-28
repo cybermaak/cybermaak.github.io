@@ -1,0 +1,199 @@
+{
+  "public_release": "1.2.0",
+  "verified_on": "2026-11-27",
+  "public_release_date": "2026-11-26T17:22:19Z",
+  "verification_url": "https://itunes.apple.com/lookup?id=6773775419&country=us",
+  "assets": [
+    {
+      "file": "page-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 01_PageMode.png",
+      "sha256": "62620f8942cd6ca6ce5c10d0bf1330b3f70bf234400652fe0ebfb68696317a0b",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "dark-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 02_DarkMode.png",
+      "sha256": "1ab638b99f8a04d489201222614ac06b6505383a1f18aec451e3387d18417ed4",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "landscape-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 03_LandscapeFocus.png",
+      "sha256": "a8f6ddb9fb0502b665dcc85f1aeefdf5de62cfeb6f682e7d7350a006f3380d18",
+      "dimensions": [
+        2868,
+        1320
+      ]
+    },
+    {
+      "file": "focus-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 05_FocusMode.png",
+      "sha256": "bac26c54bf1ccf5030eb4643cf2f74a09fa2e768013671573a1ecef57baf873b",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "tracking-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 07_KhatmahTracking.png",
+      "sha256": "1e5d5442e954e1c92e9e26a0a1aad8ba1deb86812aef8205122747824421241d",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "bookmarks-1.2-en.png",
+      "source": "approved 1.2.0 en-US listing screenshot: 10_Bookmarks.png",
+      "sha256": "57b91bb145ac77e18d15f73af21c8e0ed03ceb07c013c783ab17abf8147c9fd8",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "duo-spread-en.png",
+      "source": "approved 1.2.0 en-US Duo listing screenshot: 01_OpenSpread.png",
+      "sha256": "9c496e0b6ea94cf34f323943c910e3e6f1d47dc6517d95cd1cbf6925202804cb",
+      "dimensions": [
+        2853,
+        2007
+      ]
+    },
+    {
+      "file": "page-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 01_PageMode.png",
+      "sha256": "54450356d93740084f34c9d4515418072c4509f89ba3fd13c6f1ac9732bc99a5",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "dark-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 02_DarkMode.png",
+      "sha256": "9feb0a92931319c8bfbef773d6d8ea7c0c327029320829ccb66e63abeee09a24",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "landscape-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 03_LandscapeFocus.png",
+      "sha256": "5d1c4afe27d82b4e2a7522fdb6bfb7a5ec881721b28e8a182ac47efe3c1d03ae",
+      "dimensions": [
+        2868,
+        1320
+      ]
+    },
+    {
+      "file": "focus-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 05_FocusMode.png",
+      "sha256": "739c0f297ba6536f9a945ee4df063cf3d09d9b7c7c70b2262950a781af404276",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "tracking-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 07_KhatmahTracking.png",
+      "sha256": "285da58bb74885c5a62ef1eedd881c298dcd86ee025f285b1baa33a605c0a910",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "bookmarks-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA listing screenshot: 10_Bookmarks.png",
+      "sha256": "2fa3494ab2f47f954e4a5569464c129b4ef51fc246783f271e89cbbcb347ab68",
+      "dimensions": [
+        1320,
+        2868
+      ]
+    },
+    {
+      "file": "duo-spread-ar.png",
+      "source": "approved 1.2.0 ar-SA Duo listing screenshot: 01_OpenSpread.png",
+      "sha256": "4a1ddfa2abe5267300b3ed498494aebd72b68ce34096cac20e3dab797df36a16",
+      "dimensions": [
+        2853,
+        2007
+      ]
+    },
+    {
+      "file": "iphone-duo-open-landscape.png",
+      "source": "Apple iPhone Duo bezel pack, Night Sky Inner Open Landscape, existing local asset",
+      "sha256": "bd684d4cd2b68756ca008c158b9c0cbfeeb134bf3b5e481b3d0dd02d783211f1",
+      "frame": [
+        3093,
+        2247
+      ],
+      "screen": [
+        120,
+        120,
+        2853,
+        2007
+      ],
+      "dimensions": [
+        3093,
+        2247
+      ]
+    },
+    {
+      "file": "landscape-dark-1.2-en.png",
+      "source": "approved 1.2.0 en-US landscape preview, complete frame at 12 seconds",
+      "source_sha256": "bb679b9266b6964bc840e76c45f44fca30524be5b74f7a0bb407373a62f465b0",
+      "sha256": "1b361cb120f51d460f2c6bcaf20cc4d7e3574767e122ff8d44315651a534b476",
+      "dimensions": [
+        1920,
+        886
+      ]
+    },
+    {
+      "file": "social-card-en-v2.png",
+      "source": "approved 11C composition with public 1.2.0 Page screenshot",
+      "sha256": "810b801049b466d2a9e54909d4c59c79d5eed61bc0b30fc3d10a34ed5f05147b",
+      "dimensions": [
+        1200,
+        630
+      ]
+    },
+    {
+      "file": "landscape-dark-1.2-ar.png",
+      "source": "approved 1.2.0 ar-SA landscape preview, complete frame at 12 seconds",
+      "source_sha256": "55ef80f8e39360fb3e418f895fe6e538465e1395e65db363c735290cb4c801ed",
+      "sha256": "10a76cea85d7e234ad1b32ee407670cbb602ef4c230b471cfa117766b1ec76cb",
+      "dimensions": [
+        1920,
+        886
+      ]
+    },
+    {
+      "file": "social-card-ar-v2.png",
+      "source": "approved 11C composition with public 1.2.0 Page screenshot",
+      "sha256": "c42121374a7806a25d1ca02992f64f98a689bc617105e52b308bf49b8013824f",
+      "dimensions": [
+        1200,
+        630
+      ]
+    }
+  ],
+  "social_renderer": "social-cards/render-release-1.2.swift",
+  "social_renderer_sha256": "b689865f82cbed94df6b6fee01c78bbaa742350df8485fec7d002dda340bd097",
+  "social_repeat_byte_identical": true,
+  "macOS": "27.2.1",
+  "fonts": {
+    "/System/Library/Fonts/GeezaPro.ttc": "42e4302bb33db1869a17f1af1e7e9bd6d1b594c0292c683b51d4db0ea5d1206a",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf": "4f54eb299fccea7f103edeb0d92437359bfd4441811d53222b82b335369f6218"
+  }
+}

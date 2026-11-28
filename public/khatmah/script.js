@@ -1,8 +1,14 @@
 (() => {
   const strings = {
     en: {
+      duoLink: "Explore facing pages on iPhone Duo",
+      duoTitle: "Unfold a familiar Mushaf.",
+      duoBody: "Open iPhone Duo in landscape for two facing pages. Turn them with a page curl, or use the arrow buttons.",
+      duoDetail: "Fold or unfold your phone and continue at the same passage on either display.",
+      duoAlt: "Khatmah on the open iPhone Duo showing two facing Mushaf pages in landscape",
+      duoCaption: "Facing pages on iPhone Duo",
       title: 'Khatmah — Quran reading and khatma tracking',
-      description: 'Read the Quran and follow your khatmas at your own pace with Khatmah for iPhone.',
+      description: 'Read the Quran, follow your khatmas, and unfold facing pages on iPhone Duo. Khatmah keeps your place as you read.',
       siteNav: 'Site', brand: 'Khatmah', allApps: 'All apps',
       switchLabel: 'Switch to Arabic', switchText: 'العربية', storeAction: 'Download Khatmah on the App Store',
       socialAlt: 'Khatmah app icon and name beside an iPhone Quran reading screen and App Store download badge',
@@ -16,12 +22,12 @@
       trackingCaption: 'Keep your khatma together', viewFull: 'View full size',
       readTitle: 'Read your way.',
       readBody: 'Page Mode preserves the familiar Mushaf. Focus Scroll gives the line you’re reading a clear place to follow.',
-      readDetail: 'Move between reading views without losing your place.',
+      readDetail: 'A refreshed paper layout gives the Quran text and Tajweed guide more breathing room. Switch reading views without losing your place.',
       focusAlt: 'Khatmah Focus Scroll reading screen', focusCaption: 'Focus Scroll',
       progressCaption: 'Khatmah progress', bookmarksAlt: 'Khatmah bookmarks screen showing saved reading places',
       bookmarksCaption: 'Saved places', khatmaTitle: 'Continue your khatma.',
       khatmaBody: 'Track the khatmas you’re reading and return to a saved place when you come back.',
-      khatmaDetail: 'Your reading and progress stay on your iPhone.',
+      khatmaDetail: 'Your reading and progress stay on your iPhone. On Duo, reading time on either page of a spread counts toward your khatma.',
       comfortTitle: 'Comfortable in more places.',
       comfortBody: 'Choose a dark reading theme, or turn your iPhone sideways for a wider Focus view.',
       darkAlt: 'Khatmah’s dark theme showing the Mushaf page', darkCaption: 'Dark theme',
@@ -38,8 +44,14 @@
       trademark: 'Apple, the Apple logo, and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries.'
     },
     ar: {
+      duoLink: "اكتشف القراءة على صفحتين في ⁨iPhone Duo⁩",
+      duoTitle: "افتح المصحف على صفحتين.",
+      duoBody: "افتح ⁨iPhone Duo⁩ أفقيًا لقراءة صفحتين متقابلتين. قلّبهما بحركة تشبه صفحات المصحف، أو استخدم أزرار التنقّل.",
+      duoDetail: "اطوِ الهاتف أو افتحه، وواصل القراءة من الموضع نفسه على أيّ من الشاشتين.",
+      duoAlt: "تطبيق ختمة على شاشة iPhone Duo المفتوحة يعرض صفحتين متقابلتين من المصحف أفقيًا",
+      duoCaption: "صفحتان متقابلتان على ⁨iPhone Duo⁩",
       title: 'ختمة — قراءة القرآن ومتابعة الختمات',
-      description: 'اقرأ القرآن وتابع ختماتك بالطريقة التي تناسبك مع تطبيق ختمة على iPhone.',
+      description: 'اقرأ القرآن وتابع ختماتك، وافتح صفحتين متقابلتين على iPhone Duo. يحفظ تطبيق ختمة موضعك لتواصل القراءة.',
       siteNav: 'تصفح الموقع', brand: 'ختمة', allApps: 'جميع التطبيقات',
       switchLabel: 'التبديل إلى الإنجليزية', switchText: 'English', storeAction: 'تنزيل تطبيق ختمة من \u2068App Store\u2069',
       socialAlt: 'أيقونة ختمة بجانب شاشة قراءة القرآن على iPhone وشارة التنزيل من App Store',
@@ -53,12 +65,12 @@
       trackingCaption: 'تابع ختمتك', viewFull: 'عرض بالحجم الكامل',
       readTitle: 'اقرأ كما تحب.',
       readBody: 'اختر «صفحة المصحف» بتخطيطها المألوف، أو اقرأ سطرًا بسطر مع «تركيز السطر».',
-      readDetail: 'بدّل بين طريقتَي القراءة وموضعك محفوظ.',
+      readDetail: 'تنسيق ورقي متجدد ومساحات أوضح حول النص ودليل ألوان التجويد. بدّل بين طريقتَي القراءة وموضعك محفوظ.',
       focusAlt: 'شاشة القراءة في تركيز السطر في تطبيق ختمة', focusCaption: 'تركيز السطر',
       progressCaption: 'تقدم الختمة', bookmarksAlt: 'شاشة المواضع المحفوظة في تطبيق ختمة',
       bookmarksCaption: 'مواضعك المحفوظة', khatmaTitle: 'واصل ختمتك.',
       khatmaBody: 'تابع ختماتك، وارجع إلى موضع حفظته كلما عدت إلى القراءة.',
-      khatmaDetail: 'موضع قراءتك وتقدّم ختمتك محفوظان على \u2068iPhone\u2069.',
+      khatmaDetail: 'موضع قراءتك وتقدّم ختمتك محفوظان على \u2068iPhone\u2069. وعلى \u2068Duo\u2069، تُحتسب قراءتك في كلتا الصفحتين ضمن تقدّم الختمة.',
       comfortTitle: 'قراءة مريحة في كل وضع.',
       comfortBody: 'اختر المظهر الداكن، أو أدر \u2068iPhone\u2069 أفقيًا لقراءة أوسع في تركيز السطر.',
       darkAlt: 'صفحة المصحف في تطبيق ختمة بالمظهر الداكن', darkCaption: 'المظهر الداكن',
@@ -76,8 +88,8 @@
     }
   };
   const media = {
-    en: { badge: 'app-store-badge.svg', page: 'page.png', tracking: 'tracking.png', bookmarks: 'bookmarks.png', focus: 'focus-en.png', dark: 'dark.png', landscape: 'landscape.png', landscapeDark: 'landscape-dark-en.png', sharing: 'sharing-rendered-preview.png' },
-    ar: { badge: 'app-store-badge-ar.svg', page: 'page-ar.png', tracking: 'tracking-ar.png', bookmarks: 'bookmarks-ar.png', focus: 'focus-ar.png', dark: 'dark-ar.png', landscape: 'landscape-ar.png', landscapeDark: 'landscape-dark-ar.png', sharing: 'sharing-rendered-preview-ar.png' }
+    en: { duo: 'duo-spread-en.png', badge: 'app-store-badge.svg', page: 'page-1.2-en.png', tracking: 'tracking-1.2-en.png', bookmarks: 'bookmarks-1.2-en.png', focus: 'focus-1.2-en.png', dark: 'dark-1.2-en.png', landscape: 'landscape-1.2-en.png', landscapeDark: 'landscape-dark-1.2-en.png', sharing: 'sharing-rendered-preview.png' },
+    ar: { duo: 'duo-spread-ar.png', badge: 'app-store-badge-ar.svg', page: 'page-1.2-ar.png', tracking: 'tracking-1.2-ar.png', bookmarks: 'bookmarks-1.2-ar.png', focus: 'focus-1.2-ar.png', dark: 'dark-1.2-ar.png', landscape: 'landscape-1.2-ar.png', landscapeDark: 'landscape-dark-1.2-ar.png', sharing: 'sharing-rendered-preview-ar.png' }
   };
   const switcher = document.querySelector('.language-switch');
   const description = document.querySelector('meta[name="description"]');
@@ -97,7 +109,7 @@
     document.title = t.title;
     description.content = t.description;
     // Static HTML remains Arabic for crawlers that do not execute JavaScript.
-    const socialImage = `https://cybermaak.dev/khatmah/assets/social-card-${next}-v1.png`;
+    const socialImage = `https://cybermaak.dev/khatmah/assets/social-card-${next}-v2.png`;
     document.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(meta => { meta.content = socialImage; });
     document.querySelectorAll('meta[property="og:image:alt"], meta[name="twitter:image:alt"]').forEach(meta => { meta.content = t.socialAlt; });
     document.querySelector('meta[property="og:locale"]').content = next === 'ar' ? 'ar_SA' : 'en_US';

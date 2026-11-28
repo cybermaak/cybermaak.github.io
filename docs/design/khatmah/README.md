@@ -310,3 +310,26 @@ Safari mobile verification is incomplete after native automation stalled.
 The owner reviewed these refinements and authorized committing and pushing
 them after the responsive checks. Safari mobile verification remains incomplete
 as disclosed during review.
+
+## Released 1.2.0 website refresh
+
+Prepared November 27, 2026 for local owner review. Preserve the accepted Quiet
+editorial treatment and Arabic-first single page. The new Duo section follows
+the reading section, with an in-page link from the hero and the official
+open-landscape frame. It describes only shipped facing-page and fold/unfold
+behavior; no iPad availability claim is included. Existing reader slots use
+approved 1.2 captures. See [asset hashes and geometry](release-1.2-assets.json)
+and the current content-source record for provenance and verification limits.
+
+Regenerate updated social cards with:
+
+```sh
+CLANG_MODULE_CACHE_PATH=/private/tmp/khatmah-card-modules \
+  swift docs/design/khatmah/social-cards/render-release-1.2.swift /private/tmp/khatmah-social-12
+```
+
+Prompt: reproduce the approved 11C design with the 1.2 Page screenshot, retaining
+all icon/name/badge/frame geometry. Arabic uses the enlarged icon without an
+extra title; English keeps its title. Run the fixed renderer, compare the new
+manifest hashes, and copy only the two locale cards to public assets. The pair
+board is for review only. Versioned filenames preserve previous shared images.

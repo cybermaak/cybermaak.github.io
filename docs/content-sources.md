@@ -122,3 +122,30 @@ and input/output hashes are retained outside the public build. The Arabic
 card is embedded in static HTML for crawlers; browser language changes also
 update the social metadata. Query parameters do not localize static crawler
 responses. Earlier unselected concepts remain local review artifacts.
+
+## Khatmah 1.2.0 preparation (2026-11-27)
+
+Apple's public US lookup for app `6773775419` independently confirmed 1.2.0,
+released 2026-11-26 at 17:22:19 UTC. This local update introduces facing-page
+reading on iPhone Duo, page curls/arrow navigation, fold/unfold continuity,
+and progress tracking across both pages. Native iPad support is not advertised.
+
+Reused the release-approved English/Arabic phone and Duo screenshots. Reader,
+tracking, bookmarks, Focus, and dark images now show the 1.2 UI; the existing
+sharing-image crops remain accurate and unchanged. Dark landscape stills are
+complete frames at 12 seconds of each approved 1.2 landscape preview. The
+official Duo Night Sky open-landscape frame is unchanged: 3093×2247, with the
+2853×2007 capture at (120,120). No new simulator session was needed.
+
+Social cards preserve the selected 11C composition, replacing only its reader
+screenshot and publishing new `social-card-{ar,en}-v2.png` references. Two
+renders matched byte for byte. Previous media URLs remain intact. Input/output
+hashes and dimensions are in [the 1.2 asset manifest](design/khatmah/release-1.2-assets.json).
+
+Lead verification: website check/build, JS syntax, local image/reference checks,
+Arabic static copy, and Chrome Arabic/English layouts at 320/390/430/1440px
+passed. Duo navigation, language switching/reload, URL overrides, retained
+query/fragment, and full-width header passed; no app console errors observed.
+Mobile Safari/WebKit verification remains required before publication. This is
+a local review candidate, not a deployed update; unrelated Polytray work is
+excluded from its commit.

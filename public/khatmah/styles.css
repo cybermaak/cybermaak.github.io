@@ -62,3 +62,14 @@ html[lang="ar"] .language-switch{font-family:-apple-system,BlinkMacSystemFont,"S
 @media(max-width:760px){.hero-identity{gap:18px;margin-bottom:20px}.hero-icon{width:76px;height:76px;border-radius:18px}}
 @media(max-width:360px){.hero-identity{gap:14px}.hero-icon{width:68px;height:68px;border-radius:16px}}
 @media(max-width:360px){html[lang="en"] .hero-identity h1{font-size:44px}}
+
+/* Facing-page reading joins the existing editorial story. */
+.duo-jump{display:inline-block;margin-top:24px;color:var(--gold);font-size:15px;line-height:1.6}
+.duo-section{border-bottom:1px solid var(--line)}
+.duo-layout{grid-template-columns:.8fr 1.4fr;gap:48px}
+.duo-figure{margin:0;min-width:0}
+.duo-figure figcaption{margin-top:12px;color:var(--muted);font-size:13px;line-height:1.5}
+@media(max-width:760px){.duo-layout{grid-template-columns:1fr;gap:30px}.duo-jump{margin-top:18px}}
+
+.device-frame--duo{aspect-ratio:3093/2247}
+.device-frame--duo .device-screen{left:3.879728419%;top:5.340453939%;width:92.240543162%;height:89.319092123%!important;border-radius:3%!important}
