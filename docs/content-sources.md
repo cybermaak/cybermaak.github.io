@@ -146,6 +146,15 @@ Lead verification: website check/build, JS syntax, local image/reference checks,
 Arabic static copy, and Chrome Arabic/English layouts at 320/390/430/1440px
 passed. Duo navigation, language switching/reload, URL overrides, retained
 query/fragment, and full-width header passed; no app console errors observed.
-Mobile Safari/WebKit verification remains required before publication. This is
-a local review candidate, not a deployed update; unrelated Polytray work is
-excluded from its commit.
+Follow-up Safari 27.2/WebKit Responsive Design Mode verification passed on
+2026-11-27 against candidate `6ccee63`: Arabic/English hero and Duo layouts at
+320×852, Arabic at the 393×852 iPhone preset, localized image/text switching,
+Duo anchor navigation, reload, saved language preference, and homepage return
+and re-entry. Screenshots were visually inspected; no layout repair was needed.
+This is desktop Safari responsive verification, not physical-iPhone or iOS
+Simulator testing. Existing Chrome/build/hash evidence was reused. Local
+screenshots: `/private/tmp/khatmah-safari-ar-393.png` and
+`/private/tmp/khatmah-safari-en-320.png` (plus both 320px hero captures).
+Safari's temporary developer-menu setting was restored. This remains a local
+review candidate; no push/deployment occurred and unrelated Polytray work is
+excluded from its commits.
