@@ -155,6 +155,10 @@ This is desktop Safari responsive verification, not physical-iPhone or iOS
 Simulator testing. Existing Chrome/build/hash evidence was reused. Local
 screenshots: `/private/tmp/khatmah-safari-ar-393.png` and
 `/private/tmp/khatmah-safari-en-320.png` (plus both 320px hero captures).
-Safari's temporary developer-menu setting was restored. This remains a local
-review candidate; no push/deployment occurred and unrelated Polytray work is
-excluded from its commits.
+Safari's temporary developer-menu setting was restored. The owner approved publication on November 28, 2026. Published website
+commit `48f9fbd` integrates the approved public bytes on the existing remote
+OAuth-page baseline; unrelated Polytray work is excluded. GitHub Pages run
+`46171714981` and Cloudflare build `3c0569b0-9245-4f3a-aac2-95027ed327fc`
+succeeded. Both domains passed 24 file-byte comparisons (HTML/JS/CSS, 19
+media files, and two existing OAuth pages), Arabic/English URL checks, and
+main-route health checks. All seven information-site URLs remain reachable.

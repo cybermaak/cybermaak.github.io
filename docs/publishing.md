@@ -153,3 +153,27 @@ English switching and unchanged App Store destinations. Reuse Chrome/Safari
 UI evidence if the public candidate is identical. Preserve existing support,
 privacy and credits URLs and the separate information Worker. Private app SOP
 commits are not included in website pushes.
+
+### Verified publication result
+
+Website commit `48f9fbd1b1015931a34eefa44e6929684bd14303` published the approved
+candidate on November 28. GitHub [Website run 46171714981](https://github.com/cybermaak/cybermaak.github.io/actions/runs/46171714981)
+and Cloudflare build `3c0569b0-9245-4f3a-aac2-95027ed327fc` succeeded. Worker
+version: `9db13ffb-d572-432c-813a-3d4229f2ee59`. The build log explicitly reports
+Static output directory `public` and generated `assets.directory: public`.
+This resolves the historical uncertainty about this deployment's asset scope;
+Cloudflare is not serving the checkout root. It currently infers its configuration
+at build time, whereas GitHub deploys the checked `dist/` artifact.
+
+Both live domains matched 24 files byte-for-byte: Khatmah HTML, its versioned
+JS/CSS requests, all 19 selected 1.2 media, and both existing OAuth pages.
+Arabic/English query URLs, all four main routes, and all seven Khatmah
+information URLs passed. Existing Chrome/Safari evidence applies because the
+public Khatmah tree matches the approved candidate exactly.
+
+Wait for deployment completion before probing new media URLs: premature
+requests can cache 404 responses. In this release scoped Cloudflare URL purges
+cleared negative cache entries on cybermaak.dev; ordinary URLs then passed.
+When needed, purge only affected page/asset URLs, including relevant query
+variants, and verify the exact URLs referenced by HTML. Do not purge unrelated
+hosts or alter DNS/security rules to resolve deployment caching.
